@@ -1,4 +1,7 @@
+
 # Avengers: Doomsday
+
+**Developed by [PALLAB BAG](https://github.com/PALLAB2005)**
 
 **[Open the live site](https://anant23452.github.io/avengers-doomsday/)** · [Start the story](https://anant23452.github.io/avengers-doomsday/#avengers) · [Explore Battleworld](https://anant23452.github.io/avengers-doomsday/#battleworld)
 
@@ -35,6 +38,17 @@ Open [localhost:3000](http://localhost:3000/). The site uses HTML, CSS, JavaScri
 
 See the [3D model guide](models/README.md) for the Doom and Battleworld exports.
 
+## Developer
+
+**PALLAB BAG**
+
+- GitHub Profile: https://github.com/PALLAB2005
+- Repository: https://github.com/PALLAB2005/Avengers-Doom
+
 ## Credits
 
 This is an unofficial fan project with no affiliation with Marvel or Disney. The collision, powers, and Battleworld locations are fan interpretations. Characters and artwork belong to their respective owners. The site footer and character profiles include source links.
+
+---
+
+⭐ If you enjoyed this project, consider starring the repository!
